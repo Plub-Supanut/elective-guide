@@ -1,7 +1,7 @@
 {
   "pages": {
     "outside": {
-      "hash": "800aca1c0a89",
+      "hash": "ba0ff7e386ea",
       "snapshot": {
         "apply": "https://portal.md.chula.ac.th/SSCsapplication",
         "schedule": [
@@ -15,31 +15,31 @@
           ],
           [
             "SSCs 6 · R0",
-            "ยังไม่ประกาศ"
+            "31 ธันวาคม 2569"
           ],
           [
             "SSCs 6 · R1",
-            "27 กุมภาพันธ์ 2569"
+            "ยังไม่ประกาศ"
           ],
           [
             "SSCs 6 · R2",
-            "27 มีนาคม 2569"
+            "ยังไม่ประกาศ"
           ],
           [
             "SSCs 6 · R3",
-            "22 พฤษภาคม 2569"
+            "ยังไม่ประกาศ"
           ],
           [
             "SSCs 6 · R4",
-            "17 กรกฎาคม 2569"
+            "ยังไม่ประกาศ"
           ],
           [
             "SSCs 6 · R5",
-            "11 กันยายน 2569"
+            "ยังไม่ประกาศ"
           ],
           [
             "SSCs 6 · R6",
-            "11 กันยายน 2569"
+            "ยังไม่ประกาศ"
           ]
         ],
         "status": [
@@ -56,6 +56,11 @@
           [
             6,
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vR0Qf2rTPpd7ekjmne06WqyfRS9cXb4RPmwfubMeZq5f651ZnyWaRceOVkMchDdX56ruzatLvC7JADB/pubhtml?gid=922852250&single=true",
+            0
+          ],
+          [
+            6,
+            "https://docs.google.com/spreadsheets/d/e/2PACX-1vR0Qf2rTPpd7ekjmne06WqyfRS9cXb4RPmwfubMeZq5f651ZnyWaRceOVkMchDdX56ruzatLvC7JADB/pubhtml?gid=385966789&single=true",
             0
           ]
         ],
