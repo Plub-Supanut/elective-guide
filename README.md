@@ -5,6 +5,7 @@
   <img src="docs/preview.jpg" alt="หน้าแรก Elective Guide" width="100%" />
   <p>
     <a href="https://plub-supanut.github.io/elective-guide/"><img src="https://img.shields.io/badge/live-online-2f5d8a?style=flat-square" alt="Live site"></a>
+    <a href="https://github.com/Plub-Supanut/elective-guide/releases/latest"><img src="https://img.shields.io/github/v/release/Plub-Supanut/elective-guide?style=flat-square&label=release" alt="Latest release"></a>
     <a href="https://github.com/Plub-Supanut/elective-guide/actions/workflows/sync-ssc.yml"><img src="https://github.com/Plub-Supanut/elective-guide/actions/workflows/sync-ssc.yml/badge.svg" alt="Sync SSC data"></a>
     <a href="https://github.com/Plub-Supanut/elective-guide/commits/main"><img src="https://img.shields.io/github/last-commit/Plub-Supanut/elective-guide?style=flat-square&label=last%20update" alt="Last commit"></a>
     <img src="https://img.shields.io/badge/static-no%20build-7d9b76?style=flat-square" alt="Static, no build">
@@ -92,4 +93,5 @@ node sync-ssc.mjs                 # ดึงข้อมูล SSCs ล่า�
 
 ## License
 
-เนื้อหาและโค้ด © 2026 Plub-Supanut — ใช้เพื่อการศึกษาและการวางแผน elective ของนิสิตแพทย์
+เนื้อหาและโค้ด © 2026 Plub-Supanut — เผยแพร่ภายใต้ [CC BY-NC-SA 4.0](LICENSE)
+ใช้เพื่อการศึกษาและการวางแผน elective ของนิสิตแพทย์ · ห้ามใช้เชิงพาณิชย์ · ต้องอ้างที่มาและใช้สัญญาเดียวกัน
